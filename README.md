@@ -1,2 +1,4 @@
 # Power-BI
-Dashboard interactivo y reportes analíticos desarrollados en Power BI para la visualización, exploración y análisis eficiente de datos.
+Este repositorio reúne una serie de proyectos prácticos de Inteligencia de Negocios desarrollados en Power BI, acompañados de sus respectivas fuentes de datos en formato Excel. El objetivo principal es la exploración, modelado y visualización interactiva de métricas clave en distintos sectores operacionales y comerciales.
+
+Dentro del proyecto se incluye el análisis de datos de ventas para evaluar el rendimiento comercial (bd_ventas_ESP.xlsx), la gestión y seguimiento de integrantes u organización (bd_integrantes_Esp.xlsx), la evaluación de incidentes y accidentes en carreteras (BD-Accidentes-Carreteras.xlsx) y la métrica de desempeño en atención y calidad de servicio (Datos_de _servicio.xlsx). Cada una de estas bases de datos cuenta con su correspondiente reporte interactivo en Power BI (Prueba1 BI.pbix, Prueba2 BI.pbix, Prueba3 BI.pbix y Prueba4 BI.pbix), los cuales integran tableros dinámicos diseñados para facilitar la toma de decisiones basada en datos.
